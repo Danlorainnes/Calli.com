@@ -1,0 +1,1151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Georgia, serif;
+
+    background:#F7F2E9;
+
+    color:#333;
+}
+
+/* ---------- NAVIGATION ---------- */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 15px;
+    background:#E8DCCB;
+}
+
+.practice-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 15px;
+    background:#E8DCCB;
+}
+
+.logo{
+    width:77px;
+    height:auto;
+}
+
+.page-logo{
+    width:50px;
+    height:auto;
+}
+
+.back-btn{
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+}
+
+.back-btn img{
+    width:35px;
+    height:auto;
+    display:block;
+}
+
+.menu{
+    font-size:30px;
+    font-weight:bold;
+    cursor:pointer;
+    color:#333;
+    line-height:1;
+}
+
+.divider{
+    text-align:center;
+    margin:5px 0 10px;
+}
+
+.divider img{
+    width:300px;
+    height:auto;
+}
+
+/* ---------- HERO ---------- */
+
+.hero{
+
+    text-align:center;
+
+    padding:15px 10px;
+}
+
+.hero h4{
+
+    color:#C89D2A;
+
+    font-size:12px;
+
+    letter-spacing:3px;
+}
+
+.hero-logo{
+
+    width:210px;
+
+    margin:20px 0;
+}
+
+.hero h1{
+
+    color:#C89D2A;
+
+    font-size:17px;
+
+    margin-bottom:7px;
+}
+
+.hero p{
+
+    width:85%;
+    margin:auto;
+    font-size:15px;
+    line-height:1.2;
+}
+/* ===== FEATURES ===== */
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:50px auto;
+}
+
+.feature-card{
+    width:220px;
+    text-align:center;
+    text-decoration:none;
+    color:black;
+}
+
+.feature-card img{
+    width:120px;
+}
+
+.feature-card h3{
+    margin-top:15px;
+    font-size:24px;
+}
+
+.feature-card p{
+    margin-top:10px;
+    font-size:18px;
+    line-height:1.5;
+}
+@media (max-width:600px){
+
+    .features{
+        gap:10px;
+    }
+
+    .feature-card{
+        width:100px;
+    }
+
+    .feature-card img{
+        width:70px;
+    }
+
+    .feature-card h3{
+        font-size:10px;
+    }
+
+    .feature-card p{
+        font-size:8px;
+        line-height:1.3;
+    }
+
+}
+
+/* ===== HISTORY ===== */
+
+.history{
+    width:90%;
+    max-width:850px;
+    margin:1px auto;
+}
+
+.history h2{
+    color:#C89D2A;
+    font-size:17px;
+    margin-bottom:10px;
+}
+
+.history p{
+    font-size:13px;
+    line-height:1.7;
+    margin-bottom:18px;
+    text-align:justify;
+}
+
+.references{
+    margin-top:25px;
+}
+
+.references h3{
+    color:#C89D2A;
+    font-size:16px;
+    margin-bottom:10px;
+}
+
+.references p{
+    font-size:12px;
+    margin-bottom:8px;
+}
+
+.references a{
+    color:#444;
+    text-decoration:none;
+}
+
+.references a:hover{
+    color:#C89D2A;
+    text-decoration:underline;
+}
+
+.nav-menu a:hover{
+    background:#f5ebdc;
+}
+/* Sidebar */
+
+.sidebar{
+    position:fixed;
+    top:0;
+    left:-260px;
+    width:250px;
+    height:100%;
+    background:#F7F2E9;
+    box-shadow:2px 0 10px rgba(0,0,0,.2);
+    transition:.3s;
+    padding-top:80px;
+    z-index:1000;
+}
+
+.sidebar.show{
+    left:0;
+}
+
+.sidebar a{
+    display:block;
+    padding:18px 25px;
+    text-decoration:none;
+    color:#444;
+    font-size:18px;
+    border-bottom:1px solid #ddd;
+}
+
+.sidebar a:hover{
+    background:#E8DCCB;
+}
+
+.practice-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#E8DCCB;
+    padding:10px 15px;
+}
+
+.back-btn img{
+    width:35px;
+}
+
+.page-logo{
+    width:50px;
+}
+
+/* ===== CALLIGRAPHY PRACTICE PAGE ===== */
+
+.practice-page{
+    text-align:center;
+    padding:20px;
+}
+
+.top-arrow{
+    width:120px;
+    margin-bottom:15px;
+}
+
+.page-icon{
+    width:90px;
+    margin-bottom:20px;
+}
+
+.practice-img{
+    width:95%;
+    max-width:500px;
+    border:2px solid #555;
+}
+
+.practice-page h2{
+    color:#C89D2A;
+    font-size:20px;
+    margin-top:25px;
+}
+
+.reference-link{
+    display:block;
+    margin:5px 0;
+    text-decoration:none;
+    color:black;
+    font-size:15px;
+}
+
+.reference-text{
+    width:90%;
+    margin:20px auto;
+    font-size:15px;
+    line-height:1.7;
+}
+
+.alphabet-img{
+    width:95%;
+    max-width:600px;
+    margin-top:25px;
+}
+.font-list {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.font-card {
+    display: block;
+    width: 95%;        /* Almost the whole screen */
+    margin: 8px auto;  /* Only a small gap between cards */
+    padding: 0;
+}
+
+.font-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+.practice-sheet{
+    width:95%;
+    margin:20px auto;
+    text-align:center;
+}
+
+.practice-sheet img{
+    width:100%;
+    max-width:700px;
+    border-radius:12px;
+    display:block;
+    margin:auto;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+.download-btn,
+.next-btn,
+.start-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#C89D2A;
+    color:#fff;
+    padding:12px 22px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(200,157,42,0.25);
+}
+.download-btn{
+    margin-bottom:50px;
+}
+.download-btn:hover,
+.next-btn:hover,
+.start-btn:hover{
+    background:#A97F17;
+    transform:translateY(-2px);
+    box-shadow:0 6px 15px rgba(200,157,42,0.35);
+}
+
+.video-section{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.practice-video{
+    width:100%;
+    max-width:700px;
+    border-radius:12px;
+    margin:20px auto;
+    display:block;
+}
+
+.video-section h2{
+    color:#c79b2d;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.practice-text{
+    width: 100%;
+    max-width: 700px;
+    margin: 1px auto;
+    text-align: center;
+    color: #333;
+}
+
+.practice-text h2{
+    font-size: 30px;
+    color: #c79b2a;
+    margin-bottom: 15px;
+    line-height: 1;
+}
+
+.practice-text h3{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.practice-text .emoji{
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.practice-text p{
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 18px 0;
+    text-align:center;      /* <- better than justify on phones */
+}
+
+.practice-text .closing{
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 35px;
+}
+.penmanship-guide{
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto 50px;
+    padding: 30px;
+    background: #f8f2e8;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.penmanship-guide h1{
+    text-align: center;
+    font-size: 2.2rem;
+    color: #c79a22;
+    font-family: Georgia, serif;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.12);
+}
+
+.intro{
+    font-size: 1.1rem;
+    line-height: 1.9;
+    text-align: justify;
+    color: #333;
+    margin-bottom: 35px;
+}
+
+.tip{
+    margin-bottom: 28px;
+}
+
+.tip p{
+    font-size: 1.08rem;
+    line-height: 1.9;
+    text-align: justify;
+    color: #333;
+    margin: 8px 0;
+}
+
+.tip p strong{
+    display: block;
+    font-size: 1.25rem;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.reminder{
+    margin-top: 40px;
+    padding: 20px;
+    background: #fffaf2;
+    border-left: 6px solid #c79a22;
+    border-radius: 10px;
+}
+
+.reminder p{
+    font-size: 1.08rem;
+    line-height: 1.9;
+    text-align: justify;
+    color: #333;
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media (max-width:768px){
+
+    .penmanship-guide{
+        width:92%;
+        padding:20px;
+    }
+
+    .penmanship-guide h1{
+        font-size:1.8rem;
+    }
+
+    .intro,
+    .tip p,
+    .reminder p{
+        font-size:1rem;
+        line-height:1.8;
+    }
+
+    .tip p strong{
+        font-size:1.15rem;
+    }
+
+}
+/* ===== PEN GRIP SECTION ===== */
+
+.pen-grip-section{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    text-align:center;
+}
+
+.pen-grip-img{
+    width:100%;
+    max-width:650px;
+    border:2px solid #444;
+    display:block;
+    margin:0 auto 30px;
+}
+
+.pen-grip-section h2{
+    font-size:32px;
+    color:#222;
+    margin-bottom:15px;
+}
+
+.did-you-know{
+    max-width:700px;
+    margin:0 auto 35px;
+    font-size:20px;
+    line-height:1.8;
+}
+
+.tips-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    text-align:left;
+    flex-wrap:wrap;
+}
+
+.mistakes,
+.checklist{
+    flex:1;
+    min-width:280px;
+}
+
+.mistakes h3,
+.checklist h3{
+    color:#222;
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.mistakes p,
+.checklist p{
+    font-size:18px;
+    margin-bottom:18px;
+}
+
+.mistakes ul{
+    padding-left:20px;
+}
+
+.mistakes li{
+    margin-bottom:12px;
+    font-size:19px;
+    line-height:1.6;
+}
+
+.checklist label{
+    display:block;
+    margin-bottom:14px;
+    font-size:19px;
+    cursor:pointer;
+}
+
+.checklist input[type="checkbox"]{
+    width:20px;
+    height:20px;
+    margin-right:10px;
+    vertical-align:middle;
+    cursor:pointer;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width:768px){
+
+    .pen-grip-img{
+        width:100%;
+    }
+
+    .pen-grip-section h2{
+        font-size:24px;
+    }
+
+    .did-you-know{
+        font-size:17px;
+        line-height:1.7;
+    }
+
+    .tips-container{
+        flex-direction:column;
+        gap:30px;
+    }
+
+    .mistakes h3,
+    .checklist h3{
+        font-size:22px;
+    }
+
+    .mistakes li,
+    .checklist label{
+        font-size:17px;
+    }
+
+}
+
+#completeMessage{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    color:#c79a22;
+    text-align:center;
+}
+.exercise-menu{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+.exercise-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+    margin:50px 0;
+}
+
+.exercise-card.right{
+    flex-direction:row-reverse;
+}
+
+.exercise-link{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-decoration:none;
+    min-width:160px;
+}
+
+.exercise-number{
+    width:130px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.exercise-link span{
+    margin-top:10px;
+    color:#C89D2A;
+    font-weight:bold;
+    font-size:15px;
+}
+
+.exercise-link:hover .exercise-number{
+    transform:scale(1.08);
+}
+
+.exercise-link:hover span{
+    color:#a67c00;
+}
+
+.exercise-text{
+    flex:1;
+}
+
+.exercise-text h2{
+    color:#C89D2A;
+    font-size:28px;
+    margin-bottom:12px;
+}
+
+.exercise-text p{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+@media(max-width:768px){
+
+    .exercise-card,
+    .exercise-card.right{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .exercise-text p{
+        text-align:center;
+    }
+
+    .exercise-link{
+        order:-1;
+    }
+
+} /* CLOSE THE MEDIA QUERY */
+
+
+/* ===== EXERCISE PAGE ===== */
+
+.exercise-page{
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    padding:20px 8% 60px;
+}
+
+.exercise-title-number{
+    width:80px;
+    display:block;
+    margin:20px auto;
+}
+
+.exercise-sheet{
+    width:100%;
+    max-width:800px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+    margin-bottom:30px;
+}
+
+.exercise-title{
+    color:#c69b2c;
+    font-size:25px;
+    font-family:Georgia, serif;
+    margin-bottom:20px;
+}
+
+.exercise-description{
+    max-width:600px;
+    margin:auto;
+    font-size:15px;
+    line-height:1.2;
+    color:#333;
+    margin-bottom:35px;
+}
+.gold-btn{
+    display:inline-block;
+    padding:10px 22px;
+    background:#c69b2c;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.gold-btn:hover{
+    background:#b48818;
+    transform:translateY(-2px);
+}
+    /* Exercise 3 number */
+.exercise-title[src*="th.png"]{
+    width:90px;
+}
+
+/* Reference heading */
+.exercise-page h2{
+    color:#C69B2C !important;
+    font-size:32px;
+    margin:20px 0 15px;
+    font-family:Georgia, serif;
+}
+    
+    /* ==========================================
+   HANDWRITING.HTML - EXERCISE 1
+========================================== */
+
+/* Main Handwriting Page */
+.handwriting-page{
+    width:90%;
+    max-width:900px;
+    margin:30px auto 50px;
+    text-align:center;
+}
+.handwriting-title{
+    color:#C89D2A;
+    font-size:28px;
+    line-height:1.3;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* ==========================================
+   THREE HANDWRITING IMAGES
+========================================== */
+
+.handwriting-images{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:20px;
+    width:100%;
+    margin:30px auto 40px;
+}
+
+.handwriting-images img{
+    width:30%;
+    max-width:260px;
+    height:auto;
+    display:block;
+    object-fit:contain;
+    border-radius:10px;
+}
+
+
+/* ==========================================
+   TEXT SECTION
+========================================== */
+
+.handwriting-text{
+    width:90%;
+    max-width:750px;
+    margin:35px auto 40px;
+    text-align:center;
+}
+
+/* Paragraph Text */
+.handwriting-text p{
+    color:#333;
+    font-size:16px;
+    line-height:1.9;
+    margin:0 auto 25px;
+}
+
+
+/* ==========================================
+   MATERIALS NEEDED
+========================================== */
+
+.handwriting-text p:last-child{
+    line-height:2;
+    margin-top:30px;
+}
+
+
+/* ==========================================
+   GET STARTED BUTTON
+========================================== */
+
+.handwriting-page .gold-btn{
+    display:inline-block;
+    padding:10px 22px;
+    margin:5px auto 20px;
+    background:#C69B2C;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.handwriting-page .gold-btn:hover{
+    background:#A97F17;
+    transform:translateY(-2px);
+}
+
+
+/* ==========================================
+   BACK TO INTERFACE BUTTON
+========================================== */
+
+.back-interface{
+    display:block;
+    width:max-content;
+    margin:5px auto 25px;
+    padding:10px 22px;
+    background:#C69B2C;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.back-interface:hover{
+    background:#A97F17;
+    transform:translateY(-2px);
+}
+
+
+/* ==========================================
+   LOGO SIGNATURE
+========================================== */
+
+.logo-signature{
+    margin:25px auto 10px;
+    text-align:center;
+}
+
+.logo-signature img{
+    width:120px;
+    height:auto;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .handwriting-page{
+        width:95%;
+        margin-top:20px;
+    }
+
+    .handwriting-images{
+        gap:8px;
+        align-items:flex-start;
+    }
+
+    .handwriting-images img{
+        width:32%;
+        max-width:none;
+    }
+
+    .handwriting-text{
+        width:95%;
+        margin-top:25px;
+    }
+
+    .handwriting-text h2{
+        font-size:23px;
+        line-height:1.4;
+        margin-bottom:20px;
+    }
+
+    .handwriting-text p{
+        font-size:15px;
+        line-height:1.8;
+        margin-bottom:22px;
+    }
+
+    .handwriting-page .gold-btn,
+    .back-interface{
+        font-size:15px;
+        padding:9px 18px;
+    }
+
+    .logo-signature img{
+        width:100px;
+    }
+
+}
+/* ---------- EXERCISE PAGE ---------- */
+
+.exercise-page {
+    text-align: center;
+    padding: 20px 8% 60px;
+}
+
+/* Exercise Title */
+.exercise-page h1 {
+    color: #C99A28;
+    font-family: Georgia, serif;
+    font-size:45px;
+    margin: 25px 0 50px;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.15);
+}
+
+/* Video */
+.exercise-video {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 25px;
+}
+
+.exercise-video video {
+    width: 100%;
+    display: block;
+}
+
+/* Difficulty */
+.difficulty {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 25px 0 40px;
+}
+
+.difficulty .filled {
+    color: #000;
+}
+
+/* Next Stage Button */
+.exercise-page .gold-btn {
+    display: block;
+    width: 80%;
+    max-width: 850px;
+    margin: 0 auto 25px;
+    padding: 20px;
+}
+
+/* Back Button */
+.exercise-page .back-interface {
+    display: block;
+    width: 80%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+}
+    /* ---------- DIFFICULTY ---------- */
+
+.difficulty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 35px 0 45px;
+    font-family: Georgia, serif;
+}
+
+.difficulty-label {
+    font-size: 28px;
+}
+
+.difficulty-circles {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.circle {
+    width: 15px;
+    height: 15px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.circle.filled {
+    background-color: #000;
+    border-color: #000;
+}
+    /* =========================================
+   CONGRATULATIONS PAGE
+========================================= */
+
+.congratulations-page {
+    text-align: center;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 35px 25px 60px;
+    box-sizing: border-box;
+}
+
+/* Congratulations Heading */
+.congratulations-page h1 {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: #111;
+    margin: 15px 0 45px;
+    line-height: 1.3;
+}
+
+/* Main Message */
+.congratulations-page h2 {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #111;
+    margin: 0 auto 45px;
+}
+
+/* Paragraphs */
+.congratulations-page p {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #111;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+/* Buttons */
+.congratulations-page .gold-btn,
+.congratulations-page .back-interface {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 85%;
+    max-width: 700px;
+    min-height: 65px;
+
+    margin: 20px auto;
+
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+/* Practice Again */
+.congratulations-page .gold-btn {
+    background-color: #C99A28;
+    color: white;
+    border-radius: 25px;
+}
+
+/* Return Home */
+.congratulations-page .back-interface {
+    background-color: transparent;
+    color: #C99A28;
+    border: 5px solid #C99A28;
+    border-radius: 25px;
+}
